@@ -22,6 +22,12 @@ Node is pinned via [mise](https://mise.jdx.dev) (`mise.toml`).
 
 Build each platform on that platform.
 
+## Install on Linux (Omarchy)
+
+    scripts/install-linux.sh
+
+Installs to `~/.local/opt/tk` and adds a TK entry to the app launcher. Re-run it to update. (AppImage output needs FUSE, which Omarchy doesn't ship by default, hence the unpacked install.)
+
 ## Shortcuts
 
 Ctrl/Cmd+T new note tab · +W close tab · Ctrl+Tab / Ctrl+Shift+Tab cycle · +1…9 jump · +R reload · Alt+←/→ back/forward

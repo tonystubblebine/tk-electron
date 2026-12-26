@@ -45,7 +45,8 @@
       ],
       "category": "Office",
       "icon": "build/icon.png",
-      "executableName": "tk"
+      "executableName": "tk",
+      "syncDesktopName": true
     },
     "mac": {
       "target": [
@@ -60,5 +61,6 @@
       ],
       "icon": "build/icon.ico"
     }
-  }
+  },
+  "desktopName": "tk.desktop"
 }
