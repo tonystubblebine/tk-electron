@@ -1,0 +1,64 @@
+{
+  "name": "tk-electron",
+  "version": "0.1.0",
+  "description": "Desktop wrapper for TK (tk.xyz) with tabs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "debug": "TK_DEBUG=1 electron .",
+    "test": "node --test test/",
+    "dist": "electron-builder"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonystubblebine/tk-electron.git"
+  },
+  "keywords": [],
+  "author": "Tony Stubblebine",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tonystubblebine/tk-electron/issues"
+  },
+  "homepage": "https://github.com/tonystubblebine/tk-electron#readme",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "productName": "TK",
+  "private": true,
+  "build": {
+    "appId": "xyz.tk.desktop",
+    "productName": "TK",
+    "files": [
+      "src/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "directories": {
+      "buildResources": "build"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "pacman"
+      ],
+      "category": "Office",
+      "icon": "build/icon.png",
+      "executableName": "tk"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.productivity",
+      "icon": "build/icon.png"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'; script-src 'self'">
+<style>
+  :root { color-scheme: light dark; --bg:#f0f0f0; --tab:#e2e2e2; --active:#fff; --fg:#222; --muted:#777; --line:#d0d0d0; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1c1c1c; --tab:#282828; --active:#383838; --fg:#eee; --muted:#999; --line:#111; } }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:13px system-ui, sans-serif; user-select:none; overflow:hidden; }
+  #bar { display:flex; align-items:flex-end; height:100%; padding:6px 6px 0; gap:2px; border-bottom:1px solid var(--line); }
+  #tabs { display:flex; gap:2px; min-width:0; flex:0 1 auto; }
+  .tab { display:flex; align-items:center; gap:6px; height:32px; padding:0 8px 0 10px; min-width:60px; max-width:220px; flex:1 1 180px;
+         background:var(--tab); border-radius:8px 8px 0 0; cursor:default; overflow:hidden; }
+  .tab.active { background:var(--active); }
+  .tab img { width:14px; height:14px; flex:none; border-radius:3px; }
+  .tab .title { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--muted); }
+  .tab.active .title { color:var(--fg); }
+  .tab .close { flex:none; width:18px; height:18px; line-height:16px; text-align:center; border-radius:50%; color:var(--muted); font-size:14px; }
+  .tab .close:hover { background:rgba(128,128,128,.3); color:var(--fg); }
+  #new { flex:none; width:28px; height:28px; margin:0 0 2px 4px; border:0; border-radius:6px; background:transparent; color:var(--fg); font-size:18px; cursor:pointer; }
+  #new:hover { background:rgba(128,128,128,.25); }
+</style>
+</head>
+<body>
+<div id="bar"><div id="tabs"></div><button id="new" title="New note (Ctrl+T)">+</button></div>
+<script src="tabbar.js"></script>
+</body>
+</html>
